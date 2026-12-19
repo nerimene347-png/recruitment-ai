@@ -1,0 +1,19 @@
+Data Scientist - Fintech Startup
+
+We are looking for a Data Scientist to join our AI team.
+
+Responsibilities:
+- Build and deploy machine learning models for credit scoring.
+- Analyze large datasets and present insights to the business.
+- Work with engineers to put models in production.
+
+Requirements:
+- 2+ years of experience in data science or a similar role.
+- Strong skills in Python, Machine Learning and SQL.
+- Experience with Docker.
+- Master's or engineering degree in computer science or related field.
+
+Nice to have:
+- Experience with AWS.
+- Knowledge of NLP.
+- Fluent English.

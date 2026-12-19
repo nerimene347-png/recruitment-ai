@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-anthropic
+langchain-openai
+langchain-ollama
+pydantic
+python-dotenv
+pymupdf
+chromadb
+streamlit
