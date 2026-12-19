@@ -1,4 +1,4 @@
-# 💖 Système intelligent de recrutement (Projet 13)
+# 💖 Système intelligent de recrutement 
 
 Projet réalisé dans le cadre du module **IA avancée** — travail individuel.
 Auteur : Nerimene_Guesmi
